@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html> 
+	<body> 
+	</body>
+	<script> 
+		const entrada = [5, 9, 2, 9, 1];
+		const entrada2 = [1, 1, 1, 1, 1];
+	
+		function maiorValor(vetor) {
+			// inicializando as variáveis de maior valor e indice final
+			// devido à forma que inicializei as duas variáveis, se os valores forem todos iguais, a função retorna o índice 0
+			
+			let maiorValor = vetor[0];
+			let indiceFinal = 0
+			for(let i = 0; i < vetor.length; i++) {
+				if(vetor[i] > maiorValor) {
+					maiorValor = vetor[i];
+					indiceFinal = i;
+				}
+			}
+			return [maiorValor, indiceFinal];
+		}		
+		
+		const resultado = maiorValor(entrada);
+		const resultado2 = maiorValor(entrada);
+		
+		//quando dois valores ou mais são iguais, a função retorna sempre o menor índice
+		console.log(resultado);
+		
+		// quando os valores são todos iguais, a função retorna sempre o índice 0
+		console.log(resultado2);
+	</script>
+</html>

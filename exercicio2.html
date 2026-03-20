@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+
+<html> 
+	<body> 
+	</body>
+	<script>
+		const entrada = [2, 3, 4, 7, 10];
+		function contarPares(vetor) {
+			//criei um novo array apenas com os valores pares usando filter
+			const pares = vetor.filter((valor) => valor % 2 == 0);
+			
+			// a função retorna o tamanho do array
+			return pares.length;
+		  }
+		  qtdPares = contarPares(entrada);
+		  console.log(qtdPares);
+	</script>
+</html>
